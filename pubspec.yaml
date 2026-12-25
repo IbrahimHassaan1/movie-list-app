@@ -1,0 +1,36 @@
+name: movie_list
+description: A movie list app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+
+  # HTTP & State Management
+  http: ^1.3.0
+  provider: ^6.1.2
+
+  # UI
+
+  tmdb_flutter: ^0.1.0
+  cached_network_image:
+  url_launcher: ^6.3.1
+  smooth_star_rating_null_safety:
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

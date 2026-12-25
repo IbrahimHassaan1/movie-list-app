@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360467555790",
+    "project_id": "movie-list-project-f5e37",
+    "storage_bucket": "movie-list-project-f5e37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360467555790:android:8844f31cfe0d464f2d779f",
+        "android_client_info": {
+          "package_name": "com.example.movie_list"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtU2l0xppxMogoUg1bITwyaRkMQIdxQ1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
